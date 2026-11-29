@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "mint": "HprAo1GwX5ezFSp7yaYTeAhkj5pCjXVgs2mwRXjqpump",
-  "checkedAt": "2026-11-28T20:57:55Z",
+  "checkedAt": "2026-11-29T02:09:02Z",
   "sources": {
     "onChain": "Solana JSON-RPC",
     "market": "DexScreener",
     "launch": "Pump.fun"
   },
   "onChain": {
-    "slot": 475096276,
+    "slot": 475183802,
     "program": "spl-token-2022",
     "mintAuthority": null,
     "freezeAuthority": null,
